@@ -1,0 +1,41 @@
+Record ID,First Name,Last Name,Email,Phone Number,Company Name,Lifecycle Stage,Contact owner,Create Date,Last Activity Date,Associated Company
+1000,Amara,Adeyemi,amara.adeyemi@ashbridge.example,+1 415 555 0100,Ashbridge,Lead,Tom Reid,2026-01-10 00:00,,Ashbridge;Bluefield
+1037,Ben,Haddad,ben.haddad@northwindlabs.example,+1 415 555 0101,Northwind Labs,Marketing Qualified Lead,Ana Costa,2026-02-11 01:07,2026-11-02,Northwind Labs
+1074,Chloe,Okafor,chloe.okafor@quarrylane.example,+1 415 555 0102,Quarry Lane Media,Sales Qualified Lead,Priya Shah,2026-03-12 02:14,2026-11-03,Quarry Lane Media
+1111,Dev,Varga,dev.varga@elm-oak.example,+1 415 555 0103,Elm & Oak,Opportunity,Ben Walsh,2026-04-13 03:21,2026-11-04,Elm & Oak
+1148,Elena,Castillo,elena.castillo@kilnlabs.example,+1 415 555 0104,Kiln Labs,Customer,Former Employee (Deactivated User),2026-05-14 04:28,,Kiln Labs
+1185,Femi,Jensen,femi.jensen@bluefield.example,+1 415 555 0105,Bluefield,subscriber,Tom Reid,2026-06-15 05:35,2026-11-06,Bluefield
+1222,Grace,Quintero,grace.quintero@tidewater.example,+1 415 555 0106,Tidewater,Lead,Ana Costa,2026-07-16 06:42,2026-11-07,Tidewater
+1259,Hugo,Xu,hugo.xu@saltmarsh.example,+1 415 555 0107,Saltmarsh Foods,Marketing Qualified Lead,Priya Shah,2026-08-17 07:49,2026-11-08,Saltmarsh Foods
+1296,Ines,Eriksen,ines.eriksen@harborhall.example,+1 415 555 0108,Harbor Hall,Sales Qualified Lead,Ben Walsh,2026-09-18 08:56,,Harbor Hall
+1333,Jonas,Lindqvist,jonas.lindqvist@brightmoor.example,+1 415 555 0109,Brightmoor Health,Opportunity,Former Employee (Deactivated User),2026-01-19 09:03,2026-11-10,Brightmoor Health;Quarry Lane Media
+1370,Kai,Sato,kai.sato@copperline.example,+1 415 555 0110,Copperline,Customer,Tom Reid,2026-02-20 00:10,2026-11-11,Copperline
+1407,Lena,Zielinski,lena.zielinski@fernhill.example,+1 415 555 0111,Fernhill Logistics,subscriber,Ana Costa,2026-03-21 01:17,2026-11-12,Fernhill Logistics
+1444,Marek,Gallagher,marek.gallagher@ashbridge.example,+1 415 555 0112,Ashbridge,Lead,Priya Shah,2026-04-22 02:24,,Ashbridge
+1481,Nadia,Nakamura,nadia.nakamura@northwindlabs.example,+1 415 555 0113,Northwind Labs,Marketing Qualified Lead,Ben Walsh,2026-05-23 03:31,2026-11-14,Northwind Labs
+1518,Omar,Underwood,omar.underwood@quarrylane.example,+1 415 555 0114,Quarry Lane Media,Sales Qualified Lead,Former Employee (Deactivated User),2026-06-24 04:38,2026-11-15,Quarry Lane Media
+1555,Priya,Brennan,priya.brennan@elm-oak.example,+1 415 555 0115,Elm & Oak,Opportunity,Tom Reid,2026-07-25 05:45,2026-11-16,Elm & Oak
+1592,Quinn,Iwasaki,quinn.iwasaki@kilnlabs.example,+1 415 555 0116,Kiln Labs,Customer,Ana Costa,2026-08-26 06:52,,Kiln Labs
+1629,Rosa,Petrov,rosa.petrov@bluefield.example,+1 415 555 0117,Bluefield,subscriber,Priya Shah,2026-09-27 07:59,2026-11-18,Bluefield
+1666,Sanjay,Walsh,sanjay.walsh@tidewater.example,+1 415 555 0118,Tidewater,Lead,Ben Walsh,2026-01-10 08:06,2026-11-19,Tidewater;Fernhill Logistics
+1703,Tara,Dubois,tara.dubois@saltmarsh.example,+1 415 555 0119,Saltmarsh Foods,Marketing Qualified Lead,Former Employee (Deactivated User),2026-02-11 09:13,2026-11-20,Saltmarsh Foods
+1740,Uma,Kowalski,uma.kowalski@harborhall.example,+1 415 555 0120,Harbor Hall,Sales Qualified Lead,Tom Reid,2026-03-12 00:20,,Harbor Hall
+1777,Victor,Rossi,victor.rossi@brightmoor.example,+1 415 555 0121,Brightmoor Health,Opportunity,Ana Costa,2026-04-13 01:27,2026-11-22,Brightmoor Health
+1814,Wen,Yilmaz,wen.yilmaz@copperline.example,+1 415 555 0122,Copperline,Customer,Priya Shah,2026-05-14 02:34,2026-11-23,Copperline
+1851,Yusuf,Fischer,yusuf.fischer@fernhill.example,+1 415 555 0123,Fernhill Logistics,subscriber,Ben Walsh,2026-06-15 03:41,2026-11-24,Fernhill Logistics
+1888,Zoe,Moreau,zoe.moreau@ashbridge.example,+1 415 555 0124,Ashbridge,Lead,Former Employee (Deactivated User),2026-07-16 04:48,,Ashbridge
+1925,Aoife,Tanaka,aoife.tanaka@northwindlabs.example,+1 415 555 0125,Northwind Labs,Marketing Qualified Lead,Tom Reid,2026-08-17 05:55,2026-11-26,Northwind Labs
+1962,Bjorn,Adeyemi,bjorn.adeyemi@quarrylane.example,+1 415 555 0126,Quarry Lane Media,Sales Qualified Lead,Ana Costa,2026-09-18 06:02,2026-11-27,Quarry Lane Media
+1999,Carmen,Haddad,carmen.haddad@elm-oak.example,+1 415 555 0127,Elm & Oak,Opportunity,Priya Shah,2026-01-19 07:09,2026-11-28,Elm & Oak;Harbor Hall
+2036,Dmitri,Okafor,dmitri.okafor@kilnlabs.example,+1 415 555 0128,Kiln Labs,Customer,Ben Walsh,2026-02-20 08:16,,Kiln Labs
+2073,Eva,Varga,eva.varga@bluefield.example,+1 415 555 0129,Bluefield,subscriber,Former Employee (Deactivated User),2026-03-21 09:23,2026-11-02,Bluefield
+2110,Amara,Castillo,amara.castillo@tidewater.example,+1 415 555 0130,Tidewater,Lead,Tom Reid,2026-04-22 00:30,2026-11-03,Tidewater
+2147,Ben,Jensen,ben.jensen@saltmarsh.example,+1 415 555 0131,Saltmarsh Foods,Marketing Qualified Lead,Ana Costa,2026-05-23 01:37,2026-11-04,Saltmarsh Foods
+2184,Chloe,Quintero,chloe.quintero@harborhall.example,+1 415 555 0132,Harbor Hall,Sales Qualified Lead,Priya Shah,2026-06-24 02:44,,Harbor Hall
+2221,Dev,Xu,dev.xu@brightmoor.example,+1 415 555 0133,Brightmoor Health,Opportunity,Ben Walsh,2026-07-25 03:51,2026-11-06,Brightmoor Health
+2258,Elena,Eriksen,elena.eriksen@copperline.example,+1 415 555 0134,Copperline,Customer,Former Employee (Deactivated User),2026-08-26 04:58,2026-11-07,Copperline
+2295,Femi,Lindqvist,femi.lindqvist@fernhill.example,+1 415 555 0135,Fernhill Logistics,subscriber,Tom Reid,2026-09-27 05:05,2026-11-08,Fernhill Logistics
+2332,Grace,Sato,grace.sato@ashbridge.example,+1 415 555 0136,Ashbridge,Lead,Ana Costa,2026-01-10 06:12,,Ashbridge;Bluefield
+2369,Hugo,Zielinski,hugo.zielinski@northwindlabs.example,+1 415 555 0137,Northwind Labs,Marketing Qualified Lead,Priya Shah,2026-02-11 07:19,2026-11-10,Northwind Labs
+2406,Ines,Gallagher,ines.gallagher@quarrylane.example,+1 415 555 0138,Quarry Lane Media,Sales Qualified Lead,Ben Walsh,2026-03-12 08:26,2026-11-11,Quarry Lane Media
+2443,Jonas,Nakamura,jonas.nakamura@elm-oak.example,+1 415 555 0139,Elm & Oak,Opportunity,Former Employee (Deactivated User),2026-04-13 09:33,2026-11-12,Elm & Oak
