@@ -1,0 +1,51 @@
+First Name,Last Name,Title,Company,Company Name for Emails,Email,Email Status,Corporate Phone,# Employees,Industry,Website,Person Linkedin Url
+Kai,Yilmaz,Head of Sales,Kiln Labs,Kiln Labs,kai.yilmaz@kilnlabs.example,Verified,,1000,Food & Beverage,http://www.kilnlabs.example,https://www.linkedin.example/in/kai-yilmaz
+Lena,Fischer,Account Executive,Bluefield,Bluefield,lena.fischer@bluefield.example,Unverified,+1 415 555 0101,5000,Manufacturing,http://www.bluefield.example,https://www.linkedin.example/in/lena-fischer
+Marek,Moreau,Operations Director,Tidewater,Tidewater,marek.moreau@tidewater.example,Likely to engage,,10,Logistics,http://www.tidewater.example,https://www.linkedin.example/in/marek-moreau
+Nadia,Tanaka,Founder,Saltmarsh Foods,Saltmarsh Foods,nadia.tanaka@saltmarsh.example,Unavailable,+1 415 555 0103,50,Software,http://www.saltmarsh.example,https://www.linkedin.example/in/nadia-tanaka
+Omar,Adeyemi,Head of Sales,Harbor Hall,Harbor Hall,omar.adeyemi@harborhall.example,Verified,,200,Healthcare,http://www.harborhall.example,https://www.linkedin.example/in/omar-adeyemi
+Priya,Haddad,Account Executive,Brightmoor Health,Brightmoor Health,priya.haddad@brightmoor.example,Unverified,+1 415 555 0105,500,Media,http://www.brightmoor.example,https://www.linkedin.example/in/priya-haddad
+Quinn,Okafor,Operations Director,Copperline,Copperline,quinn.okafor@copperline.example,Likely to engage,,1000,Food & Beverage,http://www.copperline.example,https://www.linkedin.example/in/quinn-okafor
+Rosa,Varga,Founder,Fernhill Logistics,Fernhill Logistics,rosa.varga@fernhill.example,Unavailable,+1 415 555 0107,5000,Manufacturing,http://www.fernhill.example,https://www.linkedin.example/in/rosa-varga
+Sanjay,Castillo,Head of Sales,Ashbridge,Ashbridge,sanjay.castillo@ashbridge.example,Verified,,10,Logistics,http://www.ashbridge.example,https://www.linkedin.example/in/sanjay-castillo
+Tara,Jensen,Account Executive,Northwind Labs,Northwind Labs,tara.jensen@northwindlabs.example,Unverified,+1 415 555 0109,50,Software,http://www.northwindlabs.example,https://www.linkedin.example/in/tara-jensen
+Uma,Quintero,Operations Director,Quarry Lane Media,Quarry Lane Media,uma.quintero@quarrylane.example,Likely to engage,,200,Healthcare,http://www.quarrylane.example,https://www.linkedin.example/in/uma-quintero
+Victor,Xu,Founder,Elm & Oak,Elm and Oak,victor.xu@elm-oak.example,Unavailable,+1 415 555 0111,500,Media,http://www.elm-oak.example,https://www.linkedin.example/in/victor-xu
+Wen,Eriksen,Head of Sales,Kiln Labs,Kiln Labs,wen.eriksen@kilnlabs.example,Verified,,1000,Food & Beverage,http://www.kilnlabs.example,https://www.linkedin.example/in/wen-eriksen
+Yusuf,Lindqvist,Account Executive,Bluefield,Bluefield,yusuf.lindqvist@bluefield.example,Unverified,+1 415 555 0113,5000,Manufacturing,http://www.bluefield.example,https://www.linkedin.example/in/yusuf-lindqvist
+Zoe,Sato,Operations Director,Tidewater,Tidewater,zoe.sato@tidewater.example,Likely to engage,,10,Logistics,http://www.tidewater.example,https://www.linkedin.example/in/zoe-sato
+Aoife,Zielinski,Founder,Saltmarsh Foods,Saltmarsh Foods,aoife.zielinski@saltmarsh.example,Unavailable,+1 415 555 0115,50,Software,http://www.saltmarsh.example,https://www.linkedin.example/in/aoife-zielinski
+Bjorn,Gallagher,Head of Sales,Harbor Hall,Harbor Hall,bjorn.gallagher@harborhall.example,Verified,,200,Healthcare,http://www.harborhall.example,https://www.linkedin.example/in/bjorn-gallagher
+Carmen,Nakamura,Account Executive,Brightmoor Health,Brightmoor Health,carmen.nakamura@brightmoor.example,Unverified,+1 415 555 0117,500,Media,http://www.brightmoor.example,https://www.linkedin.example/in/carmen-nakamura
+Dmitri,Underwood,Operations Director,Copperline,Copperline,dmitri.underwood@copperline.example,Likely to engage,,1000,Food & Beverage,http://www.copperline.example,https://www.linkedin.example/in/dmitri-underwood
+Eva,Brennan,Founder,Fernhill Logistics,Fernhill Logistics,eva.brennan@fernhill.example,Unavailable,+1 415 555 0119,5000,Manufacturing,http://www.fernhill.example,https://www.linkedin.example/in/eva-brennan
+Amara,Iwasaki,Head of Sales,Ashbridge,Ashbridge,amara.iwasaki@ashbridge.example,Verified,,10,Logistics,http://www.ashbridge.example,https://www.linkedin.example/in/amara-iwasaki
+Ben,Petrov,Account Executive,Northwind Labs,Northwind Labs,ben.petrov@northwindlabs.example,Unverified,+1 415 555 0121,50,Software,http://www.northwindlabs.example,https://www.linkedin.example/in/ben-petrov
+Chloe,Walsh,Operations Director,Quarry Lane Media,Quarry Lane Media,chloe.walsh@quarrylane.example,Likely to engage,,200,Healthcare,http://www.quarrylane.example,https://www.linkedin.example/in/chloe-walsh
+Dev,Dubois,Founder,Elm & Oak,Elm and Oak,dev.dubois@elm-oak.example,Unavailable,+1 415 555 0123,500,Media,http://www.elm-oak.example,https://www.linkedin.example/in/dev-dubois
+Elena,Kowalski,Head of Sales,Kiln Labs,Kiln Labs,elena.kowalski@kilnlabs.example,Verified,,1000,Food & Beverage,http://www.kilnlabs.example,https://www.linkedin.example/in/elena-kowalski
+Femi,Rossi,Account Executive,Bluefield,Bluefield,femi.rossi@bluefield.example,Unverified,+1 415 555 0125,5000,Manufacturing,http://www.bluefield.example,https://www.linkedin.example/in/femi-rossi
+Grace,Yilmaz,Operations Director,Tidewater,Tidewater,grace.yilmaz@tidewater.example,Likely to engage,,10,Logistics,http://www.tidewater.example,https://www.linkedin.example/in/grace-yilmaz
+Hugo,Fischer,Founder,Saltmarsh Foods,Saltmarsh Foods,hugo.fischer@saltmarsh.example,Unavailable,+1 415 555 0127,50,Software,http://www.saltmarsh.example,https://www.linkedin.example/in/hugo-fischer
+Ines,Moreau,Head of Sales,Harbor Hall,Harbor Hall,ines.moreau@harborhall.example,Verified,,200,Healthcare,http://www.harborhall.example,https://www.linkedin.example/in/ines-moreau
+Jonas,Tanaka,Account Executive,Brightmoor Health,Brightmoor Health,jonas.tanaka@brightmoor.example,Unverified,+1 415 555 0129,500,Media,http://www.brightmoor.example,https://www.linkedin.example/in/jonas-tanaka
+Kai,Adeyemi,Operations Director,Copperline,Copperline,kai.adeyemi@copperline.example,Likely to engage,,1000,Food & Beverage,http://www.copperline.example,https://www.linkedin.example/in/kai-adeyemi
+Lena,Haddad,Founder,Fernhill Logistics,Fernhill Logistics,lena.haddad@fernhill.example,Unavailable,+1 415 555 0131,5000,Manufacturing,http://www.fernhill.example,https://www.linkedin.example/in/lena-haddad
+Marek,Okafor,Head of Sales,Ashbridge,Ashbridge,marek.okafor@ashbridge.example,Verified,,10,Logistics,http://www.ashbridge.example,https://www.linkedin.example/in/marek-okafor
+Nadia,Varga,Account Executive,Northwind Labs,Northwind Labs,nadia.varga@northwindlabs.example,Unverified,+1 415 555 0133,50,Software,http://www.northwindlabs.example,https://www.linkedin.example/in/nadia-varga
+Omar,Castillo,Operations Director,Quarry Lane Media,Quarry Lane Media,omar.castillo@quarrylane.example,Likely to engage,,200,Healthcare,http://www.quarrylane.example,https://www.linkedin.example/in/omar-castillo
+Priya,Jensen,Founder,Elm & Oak,Elm and Oak,priya.jensen@elm-oak.example,Unavailable,+1 415 555 0135,500,Media,http://www.elm-oak.example,https://www.linkedin.example/in/priya-jensen
+Quinn,Quintero,Head of Sales,Kiln Labs,Kiln Labs,quinn.quintero@kilnlabs.example,Verified,,1000,Food & Beverage,http://www.kilnlabs.example,https://www.linkedin.example/in/quinn-quintero
+Rosa,Xu,Account Executive,Bluefield,Bluefield,rosa.xu@bluefield.example,Unverified,+1 415 555 0137,5000,Manufacturing,http://www.bluefield.example,https://www.linkedin.example/in/rosa-xu
+Sanjay,Eriksen,Operations Director,Tidewater,Tidewater,sanjay.eriksen@tidewater.example,Likely to engage,,10,Logistics,http://www.tidewater.example,https://www.linkedin.example/in/sanjay-eriksen
+Tara,Lindqvist,Founder,Saltmarsh Foods,Saltmarsh Foods,tara.lindqvist@saltmarsh.example,Unavailable,+1 415 555 0139,50,Software,http://www.saltmarsh.example,https://www.linkedin.example/in/tara-lindqvist
+Uma,Sato,Head of Sales,Harbor Hall,Harbor Hall,uma.sato@harborhall.example,Verified,,200,Healthcare,http://www.harborhall.example,https://www.linkedin.example/in/uma-sato
+Victor,Zielinski,Account Executive,Brightmoor Health,Brightmoor Health,victor.zielinski@brightmoor.example,Unverified,+1 415 555 0141,500,Media,http://www.brightmoor.example,https://www.linkedin.example/in/victor-zielinski
+Wen,Gallagher,Operations Director,Copperline,Copperline,wen.gallagher@copperline.example,Likely to engage,,1000,Food & Beverage,http://www.copperline.example,https://www.linkedin.example/in/wen-gallagher
+Yusuf,Nakamura,Founder,Fernhill Logistics,Fernhill Logistics,yusuf.nakamura@fernhill.example,Unavailable,+1 415 555 0143,5000,Manufacturing,http://www.fernhill.example,https://www.linkedin.example/in/yusuf-nakamura
+Zoe,Underwood,Head of Sales,Ashbridge,Ashbridge,zoe.underwood@ashbridge.example,Verified,,10,Logistics,http://www.ashbridge.example,https://www.linkedin.example/in/zoe-underwood
+Aoife,Brennan,Account Executive,Northwind Labs,Northwind Labs,aoife.brennan@northwindlabs.example,Unverified,+1 415 555 0145,50,Software,http://www.northwindlabs.example,https://www.linkedin.example/in/aoife-brennan
+Bjorn,Iwasaki,Operations Director,Quarry Lane Media,Quarry Lane Media,bjorn.iwasaki@quarrylane.example,Likely to engage,,200,Healthcare,http://www.quarrylane.example,https://www.linkedin.example/in/bjorn-iwasaki
+Carmen,Petrov,Founder,Elm & Oak,Elm and Oak,carmen.petrov@elm-oak.example,Unavailable,+1 415 555 0147,500,Media,http://www.elm-oak.example,https://www.linkedin.example/in/carmen-petrov
+Dmitri,Walsh,Head of Sales,Kiln Labs,Kiln Labs,dmitri.walsh@kilnlabs.example,Verified,,1000,Food & Beverage,http://www.kilnlabs.example,https://www.linkedin.example/in/dmitri-walsh
+Eva,Dubois,Account Executive,Bluefield,Bluefield,eva.dubois@bluefield.example,Unverified,+1 415 555 0149,5000,Manufacturing,http://www.bluefield.example,https://www.linkedin.example/in/eva-dubois
