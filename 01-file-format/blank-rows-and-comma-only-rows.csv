@@ -1,0 +1,13 @@
+First Name,Last Name,Email,Company,Phone,Zip,Country,Created,Notes
+Alex,Kim,alex.kim0@ashbridge.example,Ashbridge,+1 415 555 0100,08813,Canada,2026-09-04,
+Tomás,Patel,tomás.patel1@copperline.example,Copperline,+1 415 555 0101,57761,United Kingdom,2026-02-27,
+Ana,Nguyen,ana.nguyen2@bluefield.example,Bluefield,+1 415 555 0102,54718,United States,2026-05-17,
+Kofi,Nguyen,kofi.nguyen3@tidewater.example,Tidewater,+1 415 555 0103,83670,Australia,2026-09-06,
+Sam,Reid,sam.reid4@tidewater.example,Tidewater,+1 415 555 0104,98030,Canada,2026-01-17,
+
+,,,,,,,,
+Tomás,Stone,tomás.stone5@harborhall.example,Harbor Hall,+1 415 555 0105,62096,Canada,2026-09-25,
+
+   
+Alex,Bell,alex.bell6@northwindlabs.example,Northwind Labs,+1 415 555 0106,61357,United States,2026-06-25,
+

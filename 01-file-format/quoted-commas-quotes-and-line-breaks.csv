@@ -1,0 +1,7 @@
+First Name,Last Name,Email,Company,Phone,Zip,Country,Created,Notes
+Alex,Reid,alex@ashbridge.example,"Ashbridge, Inc.",+1 415 555 0101,02134,United States,2026-01-02,"Said ""call me Tuesday"", then didn't"
+Priya,Shah,priya@tidewater.example,Tidewater,+1 415 555 0102,10001,United States,2026-01-03,"Line one
+Line two
+Line three"
+Sam,Bell,sam@harborhall.example,Harbor Hall,+1 415 555 0103,60601,United States,2026-01-04,
+Jordan,Kim,jordan@bluefield.example,"""Bluefield"" Partners",+1 415 555 0104,94105,United States,2026-01-05,",leading comma"
