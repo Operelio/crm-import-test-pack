@@ -1,0 +1,17 @@
+Name,Email
+Jo Smith,jo.smith@ashbridge.example
+Jo Smith,Jo.Smith@Ashbridge.example 
+Jo Smith,mailto:jo.smith@ashbridge.example
+Jo Smith,jo smith@ashbridge.example
+Jo Smith,jo.smith@ashbridge
+Jo Smith,jo.smith@@ashbridge.example
+Jo Smith,<jo.smith@ashbridge.example>
+Jo Smith,Jo Smith <jo.smith@ashbridge.example>
+Jo Smith,jo.smith@ashbridge.example; j.smith@ashbridge.example
+,info@bluefield.example
+Jo Smith,jo.smith+crm@ashbridge.example
+Jo Smith,jo.smith@ashbridge.example.
+,
+,N/A
+,none
+,test@test.example
