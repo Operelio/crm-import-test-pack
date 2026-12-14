@@ -38,13 +38,14 @@ It has one row per file, with four columns: the folder, the file name, what's wr
 
 ## Where else to find it
 
+- Operelio, with every file listed and described: [operelio.com/research/crm-import-test-pack](https://operelio.com/research/crm-import-test-pack)
 - Zenodo, with a DOI: [10.5281/zenodo.25108936](https://doi.org/10.5281/zenodo.25108936)
 - Hugging Face: [operelio/crm-import-test-pack](https://huggingface.co/datasets/operelio/crm-import-test-pack)
 - GitHub: [Operelio/crm-import-test-pack](https://github.com/Operelio/crm-import-test-pack)
 
 ## License and credit
 
-CC BY 4.0. You can use, share and change the files for any purpose, including commercial work, as long as you credit "CRM import test pack by Operelio" with a link to https://operelio.com/tools.
+CC BY 4.0. You can use, share and change the files for any purpose, including commercial work, as long as you credit "CRM import test pack by Operelio" with a link to https://operelio.com/research/crm-import-test-pack.
 
 ## About
 
